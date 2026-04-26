@@ -1,0 +1,29 @@
+.nav-link:hover
+{
+    color: black !important ;
+    border-bottom: 2px solid black !important ; 
+    /* box-shadow: inset 0px -2px 0px 0px black !important ; */
+}
+.btn{
+    borader-radius: 10px !important ;
+    box-shadow: 0px 0px 10px 0px black !important ;
+}
+.btn:hover
+{
+    background-color: black !important ;
+    color: white !important ;
+    border: 2px solid black !important ;
+    box-shadow: 0px 0px 10px 0px black !important ;
+}
+.bgOne{
+        width: 150vh !important ;
+        height: 80vh !important ;
+}
+.bg-box {
+    background-image: url("./images/bg/bg-2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    padding: 60px;
+}
